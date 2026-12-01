@@ -232,3 +232,36 @@ html.dark-mode body.home-page .news-container { background: transparent; border:
 .home-page .about-me-text > h2, .home-page .news-container > h2 { padding-bottom: 12px; margin-bottom: 18px; border-bottom: 1px solid rgba(2,71,49,.2); }
 html.dark-mode body.home-page .about-me-text > h2,
 html.dark-mode body.home-page .news-container > h2 { border-bottom-color: rgba(185,215,200,.25); }
+/* A quiet theme control at the far edge of the navigation. */
+.site-nav ul li.theme-control { right: 16px; top: 27px; }
+.theme-toggle, html.dark-mode body .theme-toggle { width: 26px; height: 26px; border: 0; background: transparent; color: #d2dbd5; opacity: .72; }
+.theme-toggle:hover, .theme-toggle:focus-visible,
+html.dark-mode body .theme-toggle:hover, html.dark-mode body .theme-toggle:focus-visible { color: #e1c77e; background: rgba(255,255,255,.06); opacity: 1; }
+.theme-toggle:focus-visible { outline: 1px solid #e1c77e; outline-offset: 3px; }
+.theme-toggle-icon { transform: scale(.78); }
+.home-page .about-me-text > h2 { padding-bottom: 10px; margin-bottom: 14px; }
+.home-page .about-me-text p, .home-page .about-me-text ul.bio-strands li { margin-bottom: 10px; }
+.home-page .about-me-text ul.bio-strands { margin-bottom: 10px; }
+@media (max-width: 760px) {
+    .site-nav ul li.theme-control { right: 10px; top: 25px; }
+    .site-header .wrapper { padding-right: 44px; }
+}
+/* Keep the theme control with the navigation rather than at the page edge. */
+.site-nav ul li.theme-control { position: static; margin-left: -14px; padding-left: 16px; border-left: 1px solid rgba(255,255,255,.2); }
+.site-header .wrapper { padding-right: 30px; }
+@media (max-width: 760px) {
+    .site-header .wrapper { padding-right: 15px; }
+    .site-nav ul li.theme-control { margin-left: -8px; padding-left: 10px; }
+}
+@media (max-width: 420px) {
+    .site-nav ul { gap: 12px; }
+    .site-nav ul li.theme-control { margin-left: -4px; padding-left: 8px; }
+}
+
+/* A consistent, softly rounded typeface throughout the website. */
+body, .site-nav ul, .intro h1, .home-page h2,
+.home-page .about-me-text > h2, .home-page .news-container > h2,
+h1, h2, h3, h4, h5, h6, button { font-family: "Nunito Sans", "Noto Sans", Helvetica, Arial, sans-serif; }
+body { font-weight: 400; }
+.intro h1, .home-page .about-me-text > h2, .home-page .news-container > h2 { font-weight: 600; }
+.site-nav ul { font-weight: 700; }
