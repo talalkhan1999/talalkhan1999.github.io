@@ -265,3 +265,58 @@ h1, h2, h3, h4, h5, h6, button { font-family: "Nunito Sans", "Noto Sans", Helvet
 body { font-weight: 400; }
 .intro h1, .home-page .about-me-text > h2, .home-page .news-container > h2 { font-weight: 600; }
 .site-nav ul { font-weight: 700; }
+/* Open Research and Teaching layouts to match the homepage. */
+.pubs-container, .course-container, .paper-container, .uni-container,
+.pubs-container:hover, .course-container:hover, .paper-container:hover,
+.paper-container:focus-within, .uni-container:hover,
+html.dark-mode body .pubs-container, html.dark-mode body .course-container,
+html.dark-mode body .paper-container, html.dark-mode body .uni-container,
+html.dark-mode body .paper-container:hover,
+html.dark-mode body .paper-container:focus-within { background: transparent; border: 0; border-radius: 0; box-shadow: none; transform: none; }
+.pubs-container, .course-container { padding: 0; }
+.paper-container { padding: 22px 0; margin-bottom: 16px; }
+.uni-container { padding: 20px 0; }
+/* Section separators matching About and Latest News. */
+.pubs-container > h1, .course-container > .teaching-section-heading {
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid rgba(2,71,49,.2);
+}
+html.dark-mode body .pubs-container > h1,
+html.dark-mode body .course-container > .teaching-section-heading {
+    border-bottom-color: rgba(185,215,200,.25);
+}
+/* Quiet separation between papers, without enclosing boxes. */
+.pubs-container > .paper-container { margin-bottom: 0; padding-block: 24px; }
+.pubs-container > .paper-container + .paper-container { border-top: 1px solid rgba(2,71,49,.09); }
+html.dark-mode body .pubs-container > .paper-container + .paper-container { border-top: 1px solid rgba(185,215,200,.12); }
+/* A subtle gold outline on hover or keyboard interaction. */
+.pubs-container .paper-container { outline: 1px solid transparent; outline-offset: 8px; transition: outline-color .18s ease; }
+.pubs-container .paper-container:hover,
+.pubs-container .paper-container:focus-within { outline-color: rgba(179,153,93,.65); }
+html.dark-mode body .pubs-container .paper-container:hover,
+html.dark-mode body .pubs-container .paper-container:focus-within { outline-color: rgba(200,169,81,.7); }
+@media (prefers-reduced-motion: reduce) {
+    .pubs-container .paper-container { transition: none; }
+}
+/* Consistent section colors and a quieter paper interaction. */
+.pubs-container > h1, .course-container > .teaching-section-heading { color: #024731; }
+html.dark-mode body .pubs-container > h1,
+html.dark-mode body .course-container > .teaching-section-heading { color: #b9d7c8; }
+.pubs-container .paper-container,
+.pubs-container .paper-container:hover,
+.pubs-container .paper-container:focus-within,
+html.dark-mode body .pubs-container .paper-container:hover,
+html.dark-mode body .pubs-container .paper-container:focus-within { outline: none; transition: background-color .18s ease; }
+.pubs-container .paper-container:hover,
+.pubs-container .paper-container:focus-within { background-color: rgba(179,153,93,.035); }
+html.dark-mode body .pubs-container .paper-container:hover,
+html.dark-mode body .pubs-container .paper-container:focus-within { background-color: rgba(200,169,81,.045); }
+@media (prefers-reduced-motion: reduce) {
+    .pubs-container .paper-container { transition: none; }
+}
+/* Match night-mode headings to the clearer mint used for Abstract. */
+html.dark-mode body .intro h1,
+html.dark-mode body.home-page h2,
+html.dark-mode body .pubs-container > h1,
+html.dark-mode body .course-container > .teaching-section-heading { color: #79cdbd; }
