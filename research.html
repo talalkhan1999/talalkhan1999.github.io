@@ -10,38 +10,31 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta name="description" content="Research publications of Muhammad Talal Khan">
     <script src="./website_files/theme.js"></script>
-    <link rel="stylesheet" href="./website_files/main.css?v=20261127-29">
+    <link rel="stylesheet" href="./website_files/main.css?v=20261130-1">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="./website_files/refresh.css?v=20261130-open-sections">
 </head>
 
 <body>
 
 <header class="site-header">
     <div class="wrapper">
-        <div class="site-identity">
-            <a class="site-title" href="https://talalkhan1999.github.io/" title="Home">Muhammad Talal Khan</a>
-        </div>
 
-        <nav class="site-nav">
-            <a href="javascript:void(0)" class="menu-icon menu.open" aria-label="Open navigation menu">
-                <svg viewBox="0 0 18 15">
-                    <path fill="#424242" d="M18,1.484H0V0h18z"></path>
-                    <path fill="#424242" d="M18,7.516H0V6.031h18z"></path>
-                    <path fill="#424242" d="M18,13.516H0V12.031h18z"></path>
-                </svg>
-            </a>
+        <nav class="site-nav" aria-label="Main navigation">
 
             <div class="trigger">
                 <h1>Main Navigation</h1>
                 <ul class="menu">
-                    <li><a href="./website_files/cv.pdf" class="page-link" target="_blank" rel="noopener">CV</a></li>
-                    <li class="current"><a href="research.html" class="page-link">Research</a></li>
-                    <li><a href="teaching.html" class="page-link">Teaching</a></li>
-                    <li class="theme-control">
+                        <li><a href="./index.html" class="page-link">Home</a></li>
+                        <li class="current"><a href="research.html" class="page-link">Research</a></li>
+                        <li><a href="teaching.html" class="page-link">Teaching</a></li>
+                        <li><a href="./website_files/cv.pdf" class="page-link" target="_blank" rel="noopener">CV</a></li>
+                        <li class="theme-control">
                         <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Enable night mode">
                             <span class="theme-toggle-icon" aria-hidden="true">☾</span>
                         </button>
                     </li>
-                </ul>
+                    </ul>
             </div>
         </nav>
     </div>
@@ -231,12 +224,6 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-    const menuIcon = document.querySelector('.site-nav .menu-icon');
-    const siteNav = document.querySelector('.site-nav');
-    menuIcon.addEventListener('click', e => {
-        e.preventDefault();
-        siteNav.classList.toggle('active');
-    });
 });
 </script>
 
